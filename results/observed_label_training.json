@@ -1,0 +1,346 @@
+{
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "training_sample_size": 35,
+  "test_sample_size": 60,
+  "shift_test_sample_size": 60,
+  "shift_probability_change": "+0.15 (clipped)",
+  "training_uses_true_probabilities": false,
+  "records": [
+    {
+      "seed": 11,
+      "method": "mse",
+      "parameters": [
+        "1/2",
+        "3/10"
+      ],
+      "test": {
+        "mean_regret": 0.0,
+        "probability_mse": 0.0014476586966666667,
+        "decision_accuracy": 1
+      },
+      "shift": {
+        "mean_regret": 0.04609333333333333,
+        "probability_mse": 0.03668166105166667,
+        "decision_accuracy": 0.8
+      }
+    },
+    {
+      "seed": 11,
+      "method": "observed_dfl",
+      "parameters": [
+        "1/5",
+        "1"
+      ],
+      "test": {
+        "mean_regret": 0.039134,
+        "probability_mse": 0.08623681536333333,
+        "decision_accuracy": 0.7833333333333333
+      },
+      "shift": {
+        "mean_regret": 0.135062,
+        "probability_mse": 0.13131118005166667,
+        "decision_accuracy": 0.6833333333333333
+      }
+    },
+    {
+      "seed": 11,
+      "method": "shift_robust_dfl",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.05281533333333333,
+        "probability_mse": 0.08410824169666667,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.15214466666666668,
+        "probability_mse": 0.13551179371833333,
+        "decision_accuracy": 0.6666666666666666
+      }
+    },
+    {
+      "seed": 11,
+      "method": "aligned_nominal",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.05281533333333333,
+        "probability_mse": 0.08410824169666667,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.15214466666666668,
+        "probability_mse": 0.13551179371833333,
+        "decision_accuracy": 0.6666666666666666
+      }
+    },
+    {
+      "seed": 11,
+      "method": "aligned_shift",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.05281533333333333,
+        "probability_mse": 0.08410824169666667,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.15214466666666668,
+        "probability_mse": 0.13551179371833333,
+        "decision_accuracy": 0.6666666666666666
+      }
+    },
+    {
+      "seed": 23,
+      "method": "mse",
+      "parameters": [
+        "3/5",
+        "3/10"
+      ],
+      "test": {
+        "mean_regret": 0.031978,
+        "probability_mse": 0.00610302362,
+        "decision_accuracy": 0.8166666666666667
+      },
+      "shift": {
+        "mean_regret": 0.013892666666666666,
+        "probability_mse": 0.006745861675,
+        "decision_accuracy": 0.85
+      }
+    },
+    {
+      "seed": 23,
+      "method": "observed_dfl",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.04419133333333333,
+        "probability_mse": 0.06543218195333333,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.240438,
+        "probability_mse": 0.160072542675,
+        "decision_accuracy": 0.4666666666666667
+      }
+    },
+    {
+      "seed": 23,
+      "method": "shift_robust_dfl",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.04419133333333333,
+        "probability_mse": 0.06543218195333333,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.240438,
+        "probability_mse": 0.160072542675,
+        "decision_accuracy": 0.4666666666666667
+      }
+    },
+    {
+      "seed": 23,
+      "method": "aligned_nominal",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.04419133333333333,
+        "probability_mse": 0.06543218195333333,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.240438,
+        "probability_mse": 0.160072542675,
+        "decision_accuracy": 0.4666666666666667
+      }
+    },
+    {
+      "seed": 23,
+      "method": "aligned_shift",
+      "parameters": [
+        "1/5",
+        "9/10"
+      ],
+      "test": {
+        "mean_regret": 0.04419133333333333,
+        "probability_mse": 0.06543218195333333,
+        "decision_accuracy": 0.75
+      },
+      "shift": {
+        "mean_regret": 0.240438,
+        "probability_mse": 0.160072542675,
+        "decision_accuracy": 0.4666666666666667
+      }
+    },
+    {
+      "seed": 37,
+      "method": "mse",
+      "parameters": [
+        "3/5",
+        "3/5"
+      ],
+      "test": {
+        "mean_regret": 0.002900666666666667,
+        "probability_mse": 0.027813094843333334,
+        "decision_accuracy": 0.95
+      },
+      "shift": {
+        "mean_regret": 0.04838933333333333,
+        "probability_mse": 0.025917928355,
+        "decision_accuracy": 0.75
+      }
+    },
+    {
+      "seed": 37,
+      "method": "observed_dfl",
+      "parameters": [
+        "3/5",
+        "1/2"
+      ],
+      "test": {
+        "mean_regret": 0.006108,
+        "probability_mse": 0.01660673151,
+        "decision_accuracy": 0.9333333333333333
+      },
+      "shift": {
+        "mean_regret": 0.04838933333333333,
+        "probability_mse": 0.015347928688333333,
+        "decision_accuracy": 0.75
+      }
+    },
+    {
+      "seed": 37,
+      "method": "shift_robust_dfl",
+      "parameters": [
+        "1/10",
+        "1"
+      ],
+      "test": {
+        "mean_regret": 0.04579133333333334,
+        "probability_mse": 0.08900260484333333,
+        "decision_accuracy": 0.7833333333333333
+      },
+      "shift": {
+        "mean_regret": 0.28158266666666665,
+        "probability_mse": 0.18937210702166668,
+        "decision_accuracy": 0.43333333333333335
+      }
+    },
+    {
+      "seed": 37,
+      "method": "aligned_nominal",
+      "parameters": [
+        "1/10",
+        "1"
+      ],
+      "test": {
+        "mean_regret": 0.04579133333333334,
+        "probability_mse": 0.08900260484333333,
+        "decision_accuracy": 0.7833333333333333
+      },
+      "shift": {
+        "mean_regret": 0.28158266666666665,
+        "probability_mse": 0.18937210702166668,
+        "decision_accuracy": 0.43333333333333335
+      }
+    },
+    {
+      "seed": 37,
+      "method": "aligned_shift",
+      "parameters": [
+        "1/10",
+        "1"
+      ],
+      "test": {
+        "mean_regret": 0.04579133333333334,
+        "probability_mse": 0.08900260484333333,
+        "decision_accuracy": 0.7833333333333333
+      },
+      "shift": {
+        "mean_regret": 0.28158266666666665,
+        "probability_mse": 0.18937210702166668,
+        "decision_accuracy": 0.43333333333333335
+      }
+    }
+  ],
+  "summary": {
+    "mse": {
+      "test": {
+        "mean_regret": 0.011626222222222222,
+        "probability_mse": 0.01178792572,
+        "decision_accuracy": 0.9222222222222222
+      },
+      "shift": {
+        "mean_regret": 0.03612511111111111,
+        "probability_mse": 0.023115150360555555,
+        "decision_accuracy": 0.8
+      }
+    },
+    "observed_dfl": {
+      "test": {
+        "mean_regret": 0.02981111111111111,
+        "probability_mse": 0.056091909608888886,
+        "decision_accuracy": 0.8222222222222222
+      },
+      "shift": {
+        "mean_regret": 0.14129644444444445,
+        "probability_mse": 0.102243883805,
+        "decision_accuracy": 0.6333333333333333
+      }
+    },
+    "shift_robust_dfl": {
+      "test": {
+        "mean_regret": 0.047599333333333334,
+        "probability_mse": 0.07951434283111111,
+        "decision_accuracy": 0.7611111111111111
+      },
+      "shift": {
+        "mean_regret": 0.22472177777777777,
+        "probability_mse": 0.161652147805,
+        "decision_accuracy": 0.5222222222222223
+      }
+    },
+    "aligned_nominal": {
+      "test": {
+        "mean_regret": 0.047599333333333334,
+        "probability_mse": 0.07951434283111111,
+        "decision_accuracy": 0.7611111111111111
+      },
+      "shift": {
+        "mean_regret": 0.22472177777777777,
+        "probability_mse": 0.161652147805,
+        "decision_accuracy": 0.5222222222222223
+      }
+    },
+    "aligned_shift": {
+      "test": {
+        "mean_regret": 0.047599333333333334,
+        "probability_mse": 0.07951434283111111,
+        "decision_accuracy": 0.7611111111111111
+      },
+      "shift": {
+        "mean_regret": 0.22472177777777777,
+        "probability_mse": 0.161652147805,
+        "decision_accuracy": 0.5222222222222223
+      }
+    }
+  }
+}

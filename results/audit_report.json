@@ -1,0 +1,11 @@
+{
+  "instances": 140,
+  "certificates_accepted_by_independent_checker": 140,
+  "rejected": [],
+  "status_counts": {
+    "INFIMUM_ONLY": 2,
+    "INFEASIBLE_PROVED": 65,
+    "OPTIMUM": 73
+  },
+  "status_or_distance_differs_from_archive": []
+}

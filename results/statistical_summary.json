@@ -1,0 +1,116 @@
+{
+  "design": "140 synthetic instances; single timing per instance; bootstrap CIs reflect between-instance variability, not machine-run uncertainty",
+  "summary": {
+    "2": {
+      "n": 25,
+      "agreements": 25,
+      "feasible_n": 18,
+      "median_exact_ms": 2.145,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        1.608,
+        2.679
+      ],
+      "median_milp_end_to_end_ms": 3.115,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        2.381,
+        4.406
+      ],
+      "median_build_ms": 0.917,
+      "median_solve_ms": 2.418,
+      "median_pairwise_time_ratio_milp_over_exact": 1.88
+    },
+    "4": {
+      "n": 25,
+      "agreements": 25,
+      "feasible_n": 16,
+      "median_exact_ms": 7.603,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        6.377,
+        10.574
+      ],
+      "median_milp_end_to_end_ms": 3.864,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        3.422,
+        4.53
+      ],
+      "median_build_ms": 2.284,
+      "median_solve_ms": 1.573,
+      "median_pairwise_time_ratio_milp_over_exact": 0.54
+    },
+    "8": {
+      "n": 25,
+      "agreements": 25,
+      "feasible_n": 11,
+      "median_exact_ms": 34.328,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        26.537,
+        45.542
+      ],
+      "median_milp_end_to_end_ms": 5.265,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        3.938,
+        7.355
+      ],
+      "median_build_ms": 4.008,
+      "median_solve_ms": 1.375,
+      "median_pairwise_time_ratio_milp_over_exact": 0.181
+    },
+    "12": {
+      "n": 25,
+      "agreements": 25,
+      "feasible_n": 12,
+      "median_exact_ms": 130.554,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        87.82,
+        157.044
+      ],
+      "median_milp_end_to_end_ms": 10.833,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        8.131,
+        13.927
+      ],
+      "median_build_ms": 8.825,
+      "median_solve_ms": 2.121,
+      "median_pairwise_time_ratio_milp_over_exact": 0.112
+    },
+    "20": {
+      "n": 25,
+      "agreements": 25,
+      "feasible_n": 11,
+      "median_exact_ms": 278.404,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        210.601,
+        345.641
+      ],
+      "median_milp_end_to_end_ms": 14.89,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        10.631,
+        21.651
+      ],
+      "median_build_ms": 12.985,
+      "median_solve_ms": 1.999,
+      "median_pairwise_time_ratio_milp_over_exact": 0.058
+    },
+    "40": {
+      "n": 15,
+      "agreements": 15,
+      "feasible_n": 7,
+      "median_exact_ms": 1282.382,
+      "exact_median_95pct_bootstrap_ci_ms": [
+        982.075,
+        1572.566
+      ],
+      "median_milp_end_to_end_ms": 21.533,
+      "milp_median_95pct_bootstrap_ci_ms": [
+        18.212,
+        38.237
+      ],
+      "median_build_ms": 19.364,
+      "median_solve_ms": 2.203,
+      "median_pairwise_time_ratio_milp_over_exact": 0.022
+    }
+  },
+  "mismatches": [],
+  "max_rss_kb": 95628,
+  "python": "3.13.5"
+}

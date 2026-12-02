@@ -1,0 +1,38 @@
+{
+  "2": {
+    "median_partition_entries": 9,
+    "max_partition_entries": 19,
+    "median_milp_binary_vars": 4,
+    "max_milp_binary_vars": 9
+  },
+  "4": {
+    "median_partition_entries": 15,
+    "max_partition_entries": 33,
+    "median_milp_binary_vars": 4,
+    "max_milp_binary_vars": 9
+  },
+  "8": {
+    "median_partition_entries": 25,
+    "max_partition_entries": 83,
+    "median_milp_binary_vars": 4,
+    "max_milp_binary_vars": 7
+  },
+  "12": {
+    "median_partition_entries": 63,
+    "max_partition_entries": 155,
+    "median_milp_binary_vars": 5,
+    "max_milp_binary_vars": 9
+  },
+  "20": {
+    "median_partition_entries": 147,
+    "max_partition_entries": 277,
+    "median_milp_binary_vars": 4,
+    "max_milp_binary_vars": 8
+  },
+  "40": {
+    "median_partition_entries": 465,
+    "max_partition_entries": 815,
+    "median_milp_binary_vars": 3,
+    "max_milp_binary_vars": 7
+  }
+}
