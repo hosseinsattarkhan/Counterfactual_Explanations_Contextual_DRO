@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Exact and verifiable counterfactual explanations for contextual distributionally robust decisions: reproducibility code"
+type: software
+authors:
+  - family-names: "Sattarkhan"
+    given-names: "Mohammad Hossein"
+    affiliation: "Industrial Engineering Department, Yazd University, Yazd, Iran"
+license: MIT
